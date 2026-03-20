@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="../index.style.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Ingeniería de Software II</title>
+</head>
+<body>
+    <section class="slide">
+        <h1>16. Complejidad Ciclomática (V(G))</h1>
+        <div class="content-grid">
+            <article>
+                <p>Métrica lógica que indica el número de caminos independientes. $V(G) = E - N + 2$.</p>
+                <p>A mayor complejidad, más difícil es testear y mantener.</p>
+            </article>
+            <figure>
+                <div style="border-left: 3px solid var(--accent); padding-left: 10px;">
+                    <code>if(a > b) { ... } <br> else { ... }</code>
+                    <p>V(G) = 2</p>
+                </div>
+            </figure>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <script src="../transitions.js"></script>
+</body>
+</html>

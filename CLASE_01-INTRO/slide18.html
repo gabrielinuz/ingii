@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="../index.style.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Ingeniería de Software II</title>
+</head>
+<body>
+    <section class="slide">
+        <h1>18. Análisis de Fronteras</h1>
+        <div class="content-grid">
+            <article>
+                <p>Los errores suelen esconderse en los extremos de los rangos de entrada.</p>
+                <p>Ejemplo: Edad (0-120). Probar: -1, 0, 1, 119, 120, 121.</p>
+            </article>
+            <figure>
+                <table style="width: 100%; font-size: 0.8rem;">
+                    <tr style="background: #333;"><td>Entrada</td><td>Estado</td></tr>
+                    <tr><td>-1</td><td>Inválido</td></tr>
+                    <tr><td>120</td><td>Válido</td></tr>
+                </table>
+            </figure>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <script src="../transitions.js"></script>
+</body>
+</html>
